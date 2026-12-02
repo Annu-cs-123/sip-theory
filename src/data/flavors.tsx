@@ -2,7 +2,7 @@ import type { Flavor } from "../types/flavour";
 
 import mocha from "../assets/images/mocha.png";
 import coffeeBean from "../assets/images/coffee-bean.png";
-import chocolate from "../assets/images/ chocolate.png";
+import chocolate from "../assets/images/chocolate.png";
 import mangoMagic from "../assets/images/Sip Theory Mango Smoothie-2.png";
 import strawberry from "../assets/images/Strawberry Swirl Whipped Cream Drink-1.png";
 import blueberry from "../assets/images/Blueberry Swirl Whipped Cream Smoothie-3.png";

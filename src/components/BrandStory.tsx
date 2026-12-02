@@ -5,7 +5,7 @@ import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import mocha from "../assets/images/mocha.png";
-import chocolate from "../assets/images/ chocolate.png";
+import chocolate from "../assets/images/chocolate.png";
 import coffeeBean from "../assets/images/coffee-bean.png";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
