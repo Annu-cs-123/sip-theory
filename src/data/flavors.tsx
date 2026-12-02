@@ -14,6 +14,7 @@ import caramel from "../assets/images/Caramel Frappe with Whipped Cream-4.png";
 import caramelPiece from "../assets/images/caramel-piece.png";
 import vanilla from "../assets/images/SIP THEORY Vanilla Blossom Frappé-5.png";
 import vanillaFlower from "../assets/images/vanilla-flower.png";
+import donutImg from "../assets/images/donut.png";
 
 const imgSrc = (img: string | { src: string }) =>
   typeof img === "string" ? img : img.src;
@@ -134,6 +135,23 @@ export const flavors: Flavor[] = [
       glow: "#DCC4A5",
       accent: "#FFE6BE",
       text: "#FFFAEF",
+    },
+  },
+  {
+    id: 7,
+    name: "Glazed",
+    subtitle: "Donut.",
+    backgroundText: "DONUT",
+    description:
+      "Soft, pillowy ring donut dipped in glossy strawberry glaze and rainbow sprinkles.",
+    price: 129,
+    image: imgSrc(donutImg),
+    ingredients: [imgSrc(halfStrawberry)],
+    theme: {
+      background: "#7A1B47",
+      glow: "#F48FB1",
+      accent: "#FFD1E3",
+      text: "#FFF2F7",
     },
   },
 ];
