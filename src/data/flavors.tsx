@@ -15,6 +15,9 @@ import caramelPiece from "../assets/images/caramel-piece.png";
 import vanilla from "../assets/images/SIP THEORY Vanilla Blossom Frappé-5.png";
 import vanillaFlower from "../assets/images/vanilla-flower.png";
 import donutImg from "../assets/images/donut.png";
+import cookieImg from "../assets/images/cookie.png";
+import pastryImg from "../assets/images/pastry.png";
+import waffleImg from "../assets/images/waffle.png";
 
 const imgSrc = (img: string | { src: string }) =>
   typeof img === "string" ? img : img.src;
@@ -152,6 +155,57 @@ export const flavors: Flavor[] = [
       glow: "#F48FB1",
       accent: "#FFD1E3",
       text: "#FFF2F7",
+    },
+  },
+  {
+    id: 8,
+    name: "Choco Chip",
+    subtitle: "Cookie.",
+    backgroundText: "COOKIE",
+    description:
+      "Warm, chewy golden-baked cookie loaded with rich dark chocolate chunks.",
+    price: 149,
+    image: imgSrc(cookieImg),
+    ingredients: [imgSrc(chocolate)],
+    theme: {
+      background: "#4A2C1A",
+      glow: "#B87A4B",
+      accent: "#F3C89B",
+      text: "#FFF5E8",
+    },
+  },
+  {
+    id: 9,
+    name: "Truffle",
+    subtitle: "Pastry.",
+    backgroundText: "PASTRY",
+    description:
+      "Layered dark chocolate sponge finished with silky ganache and fresh berries.",
+    price: 189,
+    image: imgSrc(pastryImg),
+    ingredients: [imgSrc(chocolate), imgSrc(halfStrawberry)],
+    theme: {
+      background: "#2A1215",
+      glow: "#8C3B4A",
+      accent: "#F4B6C2",
+      text: "#FFF0F3",
+    },
+  },
+  {
+    id: 10,
+    name: "Belgian",
+    subtitle: "Waffle.",
+    backgroundText: "WAFFLE",
+    description:
+      "Crisp golden Belgian waffle topped with fresh berries and warm maple drizzle.",
+    price: 199,
+    image: imgSrc(waffleImg),
+    ingredients: [imgSrc(halfStrawberry), imgSrc(blueberryFruit)],
+    theme: {
+      background: "#7A4B12",
+      glow: "#E0A84B",
+      accent: "#FFE4A3",
+      text: "#FFF9EB",
     },
   },
 ];
