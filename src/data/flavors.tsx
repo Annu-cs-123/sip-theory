@@ -5,6 +5,7 @@ import coffeeBean from "../assets/images/coffee-bean.png";
 import chocolate from "../assets/images/chocolate.png";
 import mangoMagic from "../assets/images/Sip Theory Mango Smoothie-2.png";
 import strawberry from "../assets/images/Strawberry Swirl Whipped Cream Drink-1.png";
+import halfStrawberry from "../assets/images/half-strawberry.png";
 import blueberry from "../assets/images/Blueberry Swirl Whipped Cream Smoothie-3.png";
 import caramel from "../assets/images/Caramel Frappe with Whipped Cream-4.png";
 import vanilla from "../assets/images/SIP THEORY Vanilla Blossom Frappé-5.png";
@@ -49,7 +50,7 @@ export const flavors: Flavor[] = [
     price: 229,
     image: getImage("strawberry", strawberry),
     ingredients: [
-      getImage("strawberry-fruit", chocolate),
+      getImage("strawberry-fruit", halfStrawberry),
     ],
     theme: {
       background: "#A41350",
