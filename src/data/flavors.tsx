@@ -2,24 +2,24 @@ import type { Flavor } from "../types/flavour";
 
 import mocha from "../assets/images/mocha.png";
 import coffeeBean from "../assets/images/coffee-bean.png";
-import chocolate from "../assets/images/ chocolate.png";
+import chocolate from "../assets/images/chocolate.png";
 import mangoMagic from "../assets/images/Sip Theory Mango Smoothie-2.png";
+import mangoSlice from "../assets/images/mango-slice.png";
+import fullMango from "../assets/images/full-mango.png";
 import strawberry from "../assets/images/Strawberry Swirl Whipped Cream Drink-1.png";
+import halfStrawberry from "../assets/images/half-strawberry.png";
 import blueberry from "../assets/images/Blueberry Swirl Whipped Cream Smoothie-3.png";
+import blueberryFruit from "../assets/images/blueberry-fruit.png";
 import caramel from "../assets/images/Caramel Frappe with Whipped Cream-4.png";
+import caramelPiece from "../assets/images/caramel-piece.png";
 import vanilla from "../assets/images/SIP THEORY Vanilla Blossom Frappé-5.png";
+import vanillaFlower from "../assets/images/vanilla-flower.png";
 
-const images = import.meta.glob<string>(
-  "../assets/images/*.png",
-  {
-    eager: true,
-    query: "?url",
-    import: "default",
-  }
-);
+const imgSrc = (img: string | { src: string }) =>
+  typeof img === "string" ? img : img.src;
 
-const getImage = (name: string, fallback: string) =>
-  images[`../assets/images/${name}.png`] ?? fallback;
+const getImage = (_name: string, fallback: string | { src: string }) =>
+  imgSrc(fallback);
 
 export const flavors: Flavor[] = [
   {
@@ -30,8 +30,8 @@ export const flavors: Flavor[] = [
     description:
       "Rich chocolate meets bold espresso, silky milk and a cloud of delicious cream.",
     price: 249,
-    image: mocha,
-    ingredients: [coffeeBean, chocolate],
+    image: imgSrc(mocha),
+    ingredients: [imgSrc(coffeeBean), imgSrc(chocolate)],
     theme: {
       background: "#301810",
       glow: "#986442",
@@ -49,7 +49,7 @@ export const flavors: Flavor[] = [
     price: 229,
     image: getImage("strawberry", strawberry),
     ingredients: [
-      getImage("strawberry-fruit", chocolate),
+      getImage("strawberry-fruit", halfStrawberry),
     ],
     theme: {
       background: "#A41350",
@@ -68,7 +68,8 @@ export const flavors: Flavor[] = [
     price: 239,
     image: getImage("mango", mangoMagic),
     ingredients: [
-      getImage("mango-fruit", chocolate),
+      getImage("mango-slice", mangoSlice),
+      getImage("full-mango", fullMango),
     ],
     theme: {
       background: "#B96508",
@@ -87,7 +88,7 @@ export const flavors: Flavor[] = [
     price: 269,
     image: getImage("blueberry", blueberry),
     ingredients: [
-      getImage("blueberry-fruit", chocolate),
+      getImage("blueberry-fruit", blueberryFruit),
     ],
     theme: {
       background: "#32145F",
@@ -106,8 +107,8 @@ export const flavors: Flavor[] = [
     price: 259,
     image: getImage("caramel", caramel),
     ingredients: [
-      getImage("caramel-piece", chocolate),
-      coffeeBean,
+      getImage("caramel-piece", caramelPiece),
+      imgSrc(coffeeBean),
     ],
     theme: {
       background: "#75401C",
@@ -126,7 +127,7 @@ export const flavors: Flavor[] = [
     price: 219,
     image: getImage("vanilla", vanilla),
     ingredients: [
-      getImage("coconut", chocolate),
+      getImage("vanilla-flower", vanillaFlower),
     ],
     theme: {
       background: "#826344",
