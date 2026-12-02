@@ -73,7 +73,7 @@ const ProductMenu = () => {
       {/* Section Header */}
       <div className="menu-header mb-16 text-center">
 
-        <p className="menu-heading mb-5 text-xs font-semibold tracking-[0.35em] text-mocha uppercase">
+        <p className="menu-heading mb-5 text-xs font-semibold text-mocha">
           Find your favourite
         </p>
 
@@ -107,7 +107,7 @@ const ProductMenu = () => {
 
       {/* Bottom Caption */}
       <div className="mt-20 text-center">
-        <p className="text-xs tracking-[0.3em] text-mocha uppercase">
+        <p className="text-xs text-mocha">
           Made fresh. Made for you.
         </p>
       </div>

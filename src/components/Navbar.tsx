@@ -42,7 +42,7 @@ const Navbar = () => {
         {/* Desktop Order Button */}
         <a
           href="#flavours"
-          className="hidden items-center gap-2 rounded-full border border-cream/40 px-6 py-3 text-sm text-cream transition-all hover:bg-cream hover:text-chocolate md:flex"
+          className="hidden items-center gap-2 rounded-full border border-cream/40 px-6 py-3 text-sm text-cream transition-colors hover:bg-cream hover:text-chocolate md:flex"
         >
           Explore Menu
           <ArrowUpRight size={18} />

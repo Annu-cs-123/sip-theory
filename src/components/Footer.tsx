@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="grid gap-12 md:grid-cols-2">
 
         <div>
-          <p className="mb-5 text-xs tracking-[0.3em] text-caramel uppercase">
+          <p className="mb-5 text-xs text-caramel">
             Your daily dose of happiness
           </p>
 

@@ -115,7 +115,7 @@ const BrandStory = () => {
 
       {/* Brand Content */}
       <div className="story-content relative z-30 max-w-xl">
-        <p className="story-text mb-6 text-xs tracking-[0.35em] text-caramel uppercase">
+        <p className="story-text mb-6 text-xs text-caramel">
           More than just a drink
         </p>
 

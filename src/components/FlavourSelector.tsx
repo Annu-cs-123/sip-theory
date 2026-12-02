@@ -40,10 +40,10 @@ const FlavorSelector = ({
           style={{
             backgroundColor: flavor.theme.glow,
           }}
-          className={`relative flex size-9 items-center justify-center rounded-full border-2 transition-all duration-300 md:size-12 ${
+          className={`relative flex size-9 items-center justify-center rounded-full border-2 transition-[transform,opacity,border-color] duration-300 md:size-12 ${
             activeIndex === index
               ? "scale-110 border-white ring-4 ring-white/20"
-              : "border-white/20 opacity-70 hover:scale-105 hover:opacity-100"
+              : "border-white/20 opacity-70 hover:opacity-100"
           }`}
         >
           <img

@@ -40,7 +40,7 @@ const ProductCard = ({ flavor }: ProductCardProps) => {
           src={flavor.image}
           alt={`${flavor.name} ${flavor.subtitle}`}
           loading="lazy"
-          className="relative z-10 h-[80%] w-[65%] object-contain drop-shadow-2xl transition-transform duration-700 ease-out group-hover:scale-110 group-hover:-rotate-6"
+          className="relative z-10 h-[80%] w-[65%] object-contain drop-shadow-2xl transition-transform duration-700 ease-out group-hover:-rotate-6"
         />
 
         {/* Floating Ingredients */}
@@ -50,7 +50,7 @@ const ProductCard = ({ flavor }: ProductCardProps) => {
             src={image}
             alt=""
             loading="lazy"
-            className={`absolute z-20 w-16 object-contain transition-transform duration-700 group-hover:scale-125 group-hover:rotate-12 ${
+            className={`absolute z-20 w-16 object-contain transition-transform duration-700 group-hover:rotate-12 ${
               index % 2 === 0
                 ? "top-12 right-5"
                 : "bottom-10 left-5"
