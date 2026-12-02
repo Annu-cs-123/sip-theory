@@ -11,6 +11,7 @@ import halfStrawberry from "../assets/images/half-strawberry.png";
 import blueberry from "../assets/images/Blueberry Swirl Whipped Cream Smoothie-3.png";
 import blueberryFruit from "../assets/images/blueberry-fruit.png";
 import caramel from "../assets/images/Caramel Frappe with Whipped Cream-4.png";
+import caramelPiece from "../assets/images/caramel-piece.png";
 import vanilla from "../assets/images/SIP THEORY Vanilla Blossom Frappé-5.png";
 
 const images = import.meta.glob<string>(
@@ -111,7 +112,7 @@ export const flavors: Flavor[] = [
     price: 259,
     image: getImage("caramel", caramel),
     ingredients: [
-      getImage("caramel-piece", chocolate),
+      getImage("caramel-piece", caramelPiece),
       coffeeBean,
     ],
     theme: {
