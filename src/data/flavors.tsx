@@ -9,6 +9,7 @@ import fullMango from "../assets/images/full-mango.png";
 import strawberry from "../assets/images/Strawberry Swirl Whipped Cream Drink-1.png";
 import halfStrawberry from "../assets/images/half-strawberry.png";
 import blueberry from "../assets/images/Blueberry Swirl Whipped Cream Smoothie-3.png";
+import blueberryFruit from "../assets/images/blueberry-fruit.png";
 import caramel from "../assets/images/Caramel Frappe with Whipped Cream-4.png";
 import vanilla from "../assets/images/SIP THEORY Vanilla Blossom Frappé-5.png";
 
@@ -91,7 +92,7 @@ export const flavors: Flavor[] = [
     price: 269,
     image: getImage("blueberry", blueberry),
     ingredients: [
-      getImage("blueberry-fruit", chocolate),
+      getImage("blueberry-fruit", blueberryFruit),
     ],
     theme: {
       background: "#32145F",
