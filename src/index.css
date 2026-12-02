@@ -1,0 +1,82 @@
+
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme {
+  --color-chocolate: #301810;
+  --color-mocha: #75452b;
+  --color-caramel: #c8956d;
+  --color-cream: #fff0db;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: #301810;
+  color: #fff0db;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+.hero-gradient {
+  background: radial-gradient(
+    ellipse at 60% 45%,
+    #986442 0%,
+    #75452b 25%,
+    #49271b 55%,
+    #301810 100%
+  );
+}
+
+.product-image,
+.ingredient-float {
+  will-change: transform;
+}
+
+::selection {
+  background: #c8956d;
+  color: #301810;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #301810;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #75452b;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
