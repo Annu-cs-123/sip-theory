@@ -95,19 +95,19 @@ const BrandStory = () => {
         <div className="absolute size-72 rounded-full bg-caramel/30 blur-[100px]" />
 
         <img
-          src={mocha}
+          src={mocha.src}
           alt="Sip Theory Chocolate Mocha"
           className="story-product relative z-20 h-[80%] w-[65%] object-contain drop-shadow-2xl"
         />
 
         <img
-          src={chocolate}
+          src={chocolate.src}
           alt=""
           className="story-ingredient absolute top-[15%] right-[5%] z-30 w-24"
         />
 
         <img
-          src={coffeeBean}
+          src={coffeeBean.src}
           alt=""
           className="story-ingredient absolute bottom-[15%] left-[10%] z-30 w-16"
         />

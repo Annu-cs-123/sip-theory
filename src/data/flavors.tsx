@@ -15,17 +15,11 @@ import caramelPiece from "../assets/images/caramel-piece.png";
 import vanilla from "../assets/images/SIP THEORY Vanilla Blossom Frappé-5.png";
 import vanillaFlower from "../assets/images/vanilla-flower.png";
 
-const images = import.meta.glob<string>(
-  "../assets/images/*.png",
-  {
-    eager: true,
-    query: "?url",
-    import: "default",
-  }
-);
+const imgSrc = (img: string | { src: string }) =>
+  typeof img === "string" ? img : img.src;
 
-const getImage = (name: string, fallback: string) =>
-  images[`../assets/images/${name}.png`] ?? fallback;
+const getImage = (_name: string, fallback: string | { src: string }) =>
+  imgSrc(fallback);
 
 export const flavors: Flavor[] = [
   {
@@ -36,8 +30,8 @@ export const flavors: Flavor[] = [
     description:
       "Rich chocolate meets bold espresso, silky milk and a cloud of delicious cream.",
     price: 249,
-    image: mocha,
-    ingredients: [coffeeBean, chocolate],
+    image: imgSrc(mocha),
+    ingredients: [imgSrc(coffeeBean), imgSrc(chocolate)],
     theme: {
       background: "#301810",
       glow: "#986442",
@@ -114,7 +108,7 @@ export const flavors: Flavor[] = [
     image: getImage("caramel", caramel),
     ingredients: [
       getImage("caramel-piece", caramelPiece),
-      coffeeBean,
+      imgSrc(coffeeBean),
     ],
     theme: {
       background: "#75401C",
