@@ -67,7 +67,7 @@ const ProductCard = ({ flavor }: ProductCardProps) => {
           </h3>
 
           <p className="mt-2 text-sm text-mocha">
-            350 ML · Signature Collection
+            {flavor.servingSize ?? "350 ML"} · Signature Collection
           </p>
         </div>
 
@@ -81,7 +81,7 @@ const ProductCard = ({ flavor }: ProductCardProps) => {
         href="#home"
         className="mt-5 flex w-full items-center justify-between rounded-full border border-chocolate/20 px-5 py-3 text-sm font-medium text-chocolate transition-colors hover:bg-chocolate hover:text-cream"
       >
-        Explore Drink
+        {flavor.category === "food" ? "Explore Treat" : "Explore Drink"}
         <ArrowUpRight size={18} />
       </a>
     </article>

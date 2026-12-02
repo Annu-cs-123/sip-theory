@@ -148,6 +148,8 @@ export const flavors: Flavor[] = [
     description:
       "Soft, pillowy ring donut dipped in glossy strawberry glaze and rainbow sprinkles.",
     price: 129,
+    servingSize: "1 PC",
+    category: "food",
     image: imgSrc(donutImg),
     ingredients: [imgSrc(halfStrawberry)],
     theme: {
@@ -165,6 +167,8 @@ export const flavors: Flavor[] = [
     description:
       "Warm, chewy golden-baked cookie loaded with rich dark chocolate chunks.",
     price: 149,
+    servingSize: "1 PC",
+    category: "food",
     image: imgSrc(cookieImg),
     ingredients: [imgSrc(chocolate)],
     theme: {
@@ -182,6 +186,8 @@ export const flavors: Flavor[] = [
     description:
       "Layered dark chocolate sponge finished with silky ganache and fresh berries.",
     price: 189,
+    servingSize: "1 SLICE",
+    category: "food",
     image: imgSrc(pastryImg),
     ingredients: [imgSrc(chocolate), imgSrc(halfStrawberry)],
     theme: {
@@ -199,6 +205,8 @@ export const flavors: Flavor[] = [
     description:
       "Crisp golden Belgian waffle topped with fresh berries and warm maple drizzle.",
     price: 199,
+    servingSize: "1 PC",
+    category: "food",
     image: imgSrc(waffleImg),
     ingredients: [imgSrc(halfStrawberry), imgSrc(blueberryFruit)],
     theme: {

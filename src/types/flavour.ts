@@ -5,6 +5,8 @@ export interface Flavor {
   backgroundText: string;
   description: string;
   price: number;
+  servingSize?: string;
+  category?: "drink" | "food";
   image: string;
   ingredients: string[];
   theme: {

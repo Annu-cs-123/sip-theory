@@ -329,7 +329,9 @@ const Hero = () => {
         <div className="hero-content mt-6 flex items-center gap-4">
           <span className="text-3xl font-bold">₹{flavor.price}</span>
 
-          <span className="text-xs tracking-widest opacity-60">350 ML</span>
+          <span className="text-xs tracking-widest opacity-60">
+            {activeFlavor.servingSize ?? "350 ML"}
+          </span>
         </div>
 
         <a
@@ -408,7 +410,9 @@ const Hero = () => {
         </span>
 
         <p className="max-w-[150px] text-xs leading-6 opacity-60">
-          A little indulgence in every single sip.
+          {activeFlavor.category === "food"
+            ? "A little indulgence in every single bite."
+            : "A little indulgence in every single sip."}
         </p>
       </div>
 

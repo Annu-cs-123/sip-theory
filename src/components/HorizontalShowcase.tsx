@@ -127,7 +127,7 @@ const HorizontalShowcase = () => {
       </div>
 
       <p className="mt-10 px-6 text-xs text-mocha md:px-16">
-        Six flavours. Endless possibilities.
+        Ten creations. Endless possibilities.
       </p>
     </section>
   );

@@ -87,7 +87,7 @@ const ProductMenu = () => {
         </h2>
 
         <p className="menu-heading mx-auto mt-6 max-w-md text-sm leading-7 text-mocha">
-          Six signature drinks. Six different moods.
+          Ten signature creations. Ten different moods.
           Discover your perfect sip, crafted with love
           and the finest ingredients.
         </p>
