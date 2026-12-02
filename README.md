@@ -1,33 +1,44 @@
-# React + TypeScript + Vite
+# Sip Theory
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interactive beverage showcase web application built with **Next.js (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **GSAP**, and **Lenis** smooth scrolling.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Interactive Hero & Flavour Selector**: Switch between 6 signature flavours (*Chocolate Mocha*, *Strawberry Crush*, *Mango Magic*, *Blueberry Bliss*, *Caramel Cloud*, and *Vanilla Dream*) with dynamic color themes, floating ingredient garnishes, and mouse parallax.
+- **Product Menu**: Curated grid of signature drinks with pricing, descriptions, and hover animations.
+- **Brand Story & Horizontal Showcase**: Scroll-triggered GSAP animations and horizontal showcase powered by `ScrollTrigger` and `Lenis`.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: Next.js 16 (App Router, Turbopack)
+- **UI**: React 19, Tailwind CSS v4 (`@tailwindcss/postcss`), Lucide React
+- **Animation & Scroll**: GSAP (`@gsap/react`, `ScrollTrigger`), Lenis
+- **Language & Linting**: TypeScript, Oxlint
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
-"# sip-theory" 
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Scripts
+
+- `npm run dev` — Start the Next.js development server
+- `npm run build` — Build the production bundle
+- `npm run start` — Start the production server
+- `npm run lint` — Run Oxlint
+
+## Project Structure
+
+```text
+src/
+├── app/            # Next.js App Router layout and entry page
+├── assets/images/  # Drink and ingredient PNG assets
+├── components/     # Navbar, Hero, FlavourSelector, ProductMenu, ProductCard, BrandStory, HorizontalShowcase, Footer
+├── data/           # Flavour catalog and theme definitions (flavors.tsx)
+├── hooks/          # useSmoothScroll, useMouseParallax
+└── types/          # TypeScript interfaces
+```
