@@ -330,7 +330,7 @@ const Hero = () => {
           <span className="text-3xl font-bold">₹{flavor.price}</span>
 
           <span className="text-xs tracking-widest opacity-60">
-            {activeFlavor.servingSize ?? "350 ML"}
+            {flavor.servingSize ?? "350 ML"}
           </span>
         </div>
 
@@ -410,7 +410,7 @@ const Hero = () => {
         </span>
 
         <p className="max-w-[150px] text-xs leading-6 opacity-60">
-          {activeFlavor.category === "food"
+          {flavor.category === "food"
             ? "A little indulgence in every single bite."
             : "A little indulgence in every single sip."}
         </p>
