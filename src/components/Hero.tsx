@@ -306,7 +306,7 @@ const Hero = () => {
       >
         <p
           style={{ color: flavor.theme.accent }}
-          className="hero-content mb-6 text-xs tracking-[0.3em] uppercase"
+          className="hero-content mb-6 text-xs"
         >
           The signature collection
         </p>
@@ -329,12 +329,14 @@ const Hero = () => {
         <div className="hero-content mt-6 flex items-center gap-4">
           <span className="text-3xl font-bold">₹{flavor.price}</span>
 
-          <span className="text-xs tracking-widest opacity-60">350 ML</span>
+          <span className="text-xs tracking-widest opacity-60">
+            {flavor.servingSize ?? "350 ML"}
+          </span>
         </div>
 
         <a
           href="#flavours"
-          className="hero-content mt-8 inline-flex items-center gap-5 rounded-full bg-white px-7 py-4 text-sm font-semibold text-neutral-900 transition-transform hover:scale-105"
+          className="hero-content mt-8 inline-flex items-center gap-5 rounded-full bg-white px-7 py-4 text-sm font-semibold text-neutral-900 transition-colors hover:bg-white/90 active:scale-95"
         >
           Explore Flavours
           <ArrowUpRight size={19} />
@@ -408,7 +410,9 @@ const Hero = () => {
         </span>
 
         <p className="max-w-[150px] text-xs leading-6 opacity-60">
-          A little indulgence in every single sip.
+          {flavor.category === "food"
+            ? "A little indulgence in every single bite."
+            : "A little indulgence in every single sip."}
         </p>
       </div>
 
@@ -424,7 +428,7 @@ const Hero = () => {
           onPrevious={previousFlavor}
         />
 
-        <p className="text-[10px] tracking-[0.25em] uppercase opacity-70">
+        <p className="text-[10px] opacity-70">
           Swipe to unlock a new flavour
         </p>
       </div>

@@ -24,12 +24,13 @@ const FlavorSelector = ({
         aria-label="Previous flavour"
         disabled={isAnimating}
         onClick={onPrevious}
-        className="flex size-9 items-center justify-center rounded-full border border-white/30 transition-colors hover:bg-white/20 disabled:opacity-50"
+        className="flex size-9 shrink-0 items-center justify-center rounded-full border border-white/30 transition-colors hover:bg-white/20 disabled:opacity-50"
       >
         <ChevronLeft size={20} />
       </button>
 
-      {flavors.map((flavor, index) => (
+      <div className="flex max-w-[calc(100vw-8rem)] items-center gap-2 overflow-x-auto px-1 py-1 md:max-w-none md:gap-4 md:overflow-visible">
+        {flavors.map((flavor, index) => (
         <button
           type="button"
           key={flavor.id}
@@ -40,10 +41,10 @@ const FlavorSelector = ({
           style={{
             backgroundColor: flavor.theme.glow,
           }}
-          className={`relative flex size-9 items-center justify-center rounded-full border-2 transition-all duration-300 md:size-12 ${
+          className={`relative flex size-9 shrink-0 items-center justify-center rounded-full border-2 transition-[transform,opacity,border-color] duration-300 md:size-12 ${
             activeIndex === index
               ? "scale-110 border-white ring-4 ring-white/20"
-              : "border-white/20 opacity-70 hover:scale-105 hover:opacity-100"
+              : "border-white/20 opacity-70 hover:opacity-100"
           }`}
         >
           <img
@@ -53,13 +54,14 @@ const FlavorSelector = ({
           />
         </button>
       ))}
+      </div>
 
       <button
         type="button"
         aria-label="Next flavour"
         disabled={isAnimating}
         onClick={onNext}
-        className="flex size-9 items-center justify-center rounded-full border border-white/30 transition-colors hover:bg-white/20 disabled:opacity-50"
+        className="flex size-9 shrink-0 items-center justify-center rounded-full border border-white/30 transition-colors hover:bg-white/20 disabled:opacity-50"
       >
         <ChevronRight size={20} />
       </button>

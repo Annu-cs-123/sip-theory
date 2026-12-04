@@ -60,7 +60,7 @@ const HorizontalShowcase = () => {
     >
       {/* Heading */}
       <div className="mb-10 px-6 md:px-16">
-        <p className="mb-4 text-xs tracking-[0.3em] text-mocha uppercase">
+        <p className="mb-4 text-xs text-mocha">
           The flavour experience
         </p>
 
@@ -126,8 +126,8 @@ const HorizontalShowcase = () => {
         ))}
       </div>
 
-      <p className="mt-10 px-6 text-xs tracking-[0.2em] text-mocha uppercase md:px-16">
-        Six flavours. Endless possibilities.
+      <p className="mt-10 px-6 text-xs text-mocha md:px-16">
+        Ten creations. Endless possibilities.
       </p>
     </section>
   );

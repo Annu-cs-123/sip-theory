@@ -40,7 +40,7 @@ const ProductCard = ({ flavor }: ProductCardProps) => {
           src={flavor.image}
           alt={`${flavor.name} ${flavor.subtitle}`}
           loading="lazy"
-          className="relative z-10 h-[80%] w-[65%] object-contain drop-shadow-2xl transition-transform duration-700 ease-out group-hover:scale-110 group-hover:-rotate-6"
+          className="relative z-10 h-[80%] w-[65%] object-contain drop-shadow-2xl transition-transform duration-700 ease-out group-hover:-rotate-6"
         />
 
         {/* Floating Ingredients */}
@@ -50,7 +50,7 @@ const ProductCard = ({ flavor }: ProductCardProps) => {
             src={image}
             alt=""
             loading="lazy"
-            className={`absolute z-20 w-16 object-contain transition-transform duration-700 group-hover:scale-125 group-hover:rotate-12 ${
+            className={`absolute z-20 w-16 object-contain transition-transform duration-700 group-hover:rotate-12 ${
               index % 2 === 0
                 ? "top-12 right-5"
                 : "bottom-10 left-5"
@@ -67,7 +67,7 @@ const ProductCard = ({ flavor }: ProductCardProps) => {
           </h3>
 
           <p className="mt-2 text-sm text-mocha">
-            350 ML · Signature Collection
+            {flavor.servingSize ?? "350 ML"} · Signature Collection
           </p>
         </div>
 
@@ -81,7 +81,7 @@ const ProductCard = ({ flavor }: ProductCardProps) => {
         href="#home"
         className="mt-5 flex w-full items-center justify-between rounded-full border border-chocolate/20 px-5 py-3 text-sm font-medium text-chocolate transition-colors hover:bg-chocolate hover:text-cream"
       >
-        Explore Drink
+        {flavor.category === "food" ? "Explore Treat" : "Explore Drink"}
         <ArrowUpRight size={18} />
       </a>
     </article>
